@@ -1,0 +1,15 @@
+{
+  "version": "0.18.0",
+  "files": {
+    "windows": {
+      "name": "Halation-0.18.0-windows.zip",
+      "sha256": "8f166a0307797040662a61559e88234feeab3a4c6a8d51cd9eb85c0348c622ad",
+      "size": 6260836
+    },
+    "linux": {
+      "name": "Halation-0.18.0-linux.tar.gz",
+      "sha256": "2880bb8979c91ea465299b4c949f2081acd8b92f10c5602cdfeafb11f7d5b343",
+      "size": 6853357
+    }
+  }
+}
