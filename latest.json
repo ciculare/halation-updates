@@ -1,20 +1,20 @@
 {
-  "version": "0.18.1",
+  "version": "0.18.2",
   "files": {
     "windows": {
-      "name": "Halation-0.18.1-windows.zip",
-      "sha256": "b274b6cbb2e9488cfe76a3bdfea6748240b85012ccfa5a1cfac51ab4e25a268f",
-      "size": 6260550
+      "name": "Halation-0.18.2-windows.zip",
+      "sha256": "9d0d0cd2e12e5bccd811499f3c8a966c2b06bd0d17afcffa58fa52bb57b0dfcf",
+      "size": 6263622
     },
     "mac": {
-      "name": "Halation-0.18.1-mac.zip",
-      "sha256": "fe8cd020792ec73f1eea92b8aeb76a8baacc6036c875f0487372a78863fe7b53",
-      "size": 12104003
+      "name": "Halation-0.18.2-mac.zip",
+      "sha256": "659119969e2e09e7771c57e935867f8c4791d86dc7c64e2c44f38848f95844e9",
+      "size": 12117549
     },
     "linux": {
-      "name": "Halation-0.18.1-linux.tar.gz",
-      "sha256": "92680d6a2abcf4715de223dcc350bdd55b84e4ae9e048db83d49aa9ef33c05e3",
-      "size": 6854075
+      "name": "Halation-0.18.2-linux.tar.gz",
+      "sha256": "26205197b530c8d3af8df3374f9b0d3e6f9b8ebca9a5ca7673ffced9b98bd5dc",
+      "size": 6855685
     }
   }
 }
