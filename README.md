@@ -1,10 +1,10 @@
-# Halation 0.18.2
+# Halation 0.18.3
 
 A light player with pictures that move with the music.
 
-- [Mac](files/Halation-0.18.2-mac.zip?raw=true)
-- [Windows](files/Halation-0.18.2-windows.zip?raw=true)
-- [Linux](files/Halation-0.18.2-linux.tar.gz?raw=true)
+- [Mac](files/Halation-0.18.3-mac.zip?raw=true)
+- [Windows](files/Halation-0.18.3-windows.zip?raw=true)
+- [Linux](files/Halation-0.18.3-linux.tar.gz?raw=true)
 
 Unpack it and read START HERE.txt. Halation updates itself from this page.
 
@@ -16,7 +16,7 @@ In Halation, press S and click How to connect. There are two ways for each servi
 
 **YouTube Music inside Halation:** its own website opens in Halation's window, also without an account.
 
-**On a Mac this does not work yet:** YouTube turns Halation's window away as an old browser. This is being looked into.
+On a Mac this needs Halation 0.18.3 or newer.
 
 1. Press S, click How to connect, then Play it in Halation.
 2. For your own playlists, click Sign in on the page. If Google refuses, follow your browser instead.
