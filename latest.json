@@ -6,6 +6,11 @@
       "sha256": "c2ffe680cfaa20845f85c33ad4fa37aa89d7e4fded08b2b55d059f0dc59cb01a",
       "size": 6322904
     },
+    "mac": {
+      "name": "Halation-0.19.0-mac.zip",
+      "sha256": "417ca726c5bcac99b12bfecbbfa1e8f81c61b2a96c67221e78dfe2f7d5a4294b",
+      "size": 12188196
+    },
     "linux": {
       "name": "Halation-0.19.0-linux.tar.gz",
       "sha256": "68c2d23a2b622270b30e638ccc96103ae800530b75f8b1a38b78c4b688282deb",

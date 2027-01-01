@@ -2,7 +2,7 @@
 
 A light player with pictures that move with the music.
 
-- [Mac](files/Halation-0.18.3-mac.zip?raw=true) (still 0.18.3, 0.19.0 follows)
+- [Mac](files/Halation-0.19.0-mac.zip?raw=true)
 - [Windows](files/Halation-0.19.0-windows.zip?raw=true)
 - [Linux](files/Halation-0.19.0-linux.tar.gz?raw=true)
 
