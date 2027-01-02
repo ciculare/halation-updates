@@ -1,10 +1,10 @@
-# Halation 0.19.0
+# Halation 0.19.2
 
 A light player with pictures that move with the music.
 
-- [Mac](files/Halation-0.19.0-mac.zip?raw=true)
-- [Windows](files/Halation-0.19.0-windows.zip?raw=true)
-- [Linux](files/Halation-0.19.0-linux.tar.gz?raw=true)
+- [Mac](files/Halation-0.19.0-mac.zip?raw=true) (still 0.19.0, 0.19.2 follows)
+- [Windows](files/Halation-0.19.2-windows.zip?raw=true)
+- [Linux](files/Halation-0.19.2-linux.tar.gz?raw=true)
 
 Unpack it and read START HERE.txt. Halation updates itself from this page.
 
